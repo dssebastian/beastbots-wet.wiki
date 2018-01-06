@@ -14,9 +14,15 @@ Package Name: beastbots.wet.com
     * water_usage_text (ID for simple TextView)
     * water_usage_editText (ID for EditText)
  
-# Class files
+# Class names (in *.java files)
 
-1. All Class names start will capital letter, and using **CamelCase**
+1. All Class names start will capital letter, and using **CamelCase** (i.e.no intervening spaces or punctuation, each subsequent word starts with capital letter)
 2. Activity class names suffixed with Activity. For e.g.
     * MainActivity
     * WaterUsageActivity
+
+# Attribute names in class, function parameter names, variable names (in *.java files)
+
+1. All attribute names, function parameters, variables start will small letter, using **camelCase** (the name starts with small letter). For e.g.,
+    * waterUsageButton
+    * waterUsageText
