@@ -1,3 +1,3 @@
 # Development Guidelines
 
-1. [Naming Conventions for Android Code](android_naming_conventions)
+1. [Naming Conventions for Android Code](Android Naming Conventions)
