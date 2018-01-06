@@ -16,4 +16,7 @@ Package Name: beastbots.wet.com
  
 # Class files
 
-1. All Class names start will capital letter. 
+1. All Class names start will capital letter, and using **CamelCase**
+2. Activity class names suffixed with Activity. For e.g.
+    * MainActivity
+    * WaterUsageActivity
