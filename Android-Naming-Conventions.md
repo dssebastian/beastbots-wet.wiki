@@ -1,6 +1,8 @@
-# Android Naming Conventions
+# Package Name for Application
 
-## Layout files
+Package Name: beastbots.wet.com
+
+# Layout files
 
 1. An activity layout file can be named as activity_activityname.xml. E.g.,
     * activity_main.xml (MainActivity layout file)
@@ -12,3 +14,6 @@
     * water_usage_text (ID for simple TextView)
     * water_usage_editText (ID for EditText)
  
+# Class files
+
+1. All Class names start will capital letter. 
